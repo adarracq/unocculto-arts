@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Unocculto Geography",
+    "slug": "unoccultogeo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "unoccultogeo",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "com.antoinecd.unoccultogeo"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#09090B"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.antoinecd.unoccultogeo"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+        }
+      ],
+      "expo-router",
+      [
+        "@maplibre/maplibre-react-native",
+        {
+          "android": {
+            "v11": true
+          },
+          "ios": {
+            "v11": true
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#09090B",
+          "android": {
+            "image": "./assets/images/icon.png",
+            "imageWidth": 200
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f26735d9-ed73-4a59-a906-a2c36e622cd5"
+      }
+    },
+    "owner": "antoinecd"
+  }
+}
